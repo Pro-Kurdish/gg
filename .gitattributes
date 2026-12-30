@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+﻿*.bin linguist-vendored
+*.png linguist-vendored
+host/*.js linguist-language=JavaScript
+host/*.html linguist-language=HTML
