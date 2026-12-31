@@ -407,65 +407,280 @@ window.jailbreakSuccess = function () {
     <div id="historyList" class="history"></div>
     <p class="hint" id="historyEmpty">No runs yet</p>
   </section>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pro-Kurdish Logo</title>
+    <title>Pro-Kurdish GAMER Logo Button</title>
     <style>
-        /* Base styles */
+        :root {
+            --kurd-red: #FF2B32;
+            --kurd-gold: #FFD700;
+            --kurd-gold-glow: #FFE866;
+            --kurd-green: #1B9146;
+            --kurd-green-bright: #24C45E;
+            --metal-dark: #0D1117;
+            --metal-border: #2F3947;
+            --metal-light: #52637A;
+        }
+
         body {
             margin: 0;
             padding: 0;
-            background-color: #0d0f14;
+            background-color: #06080C;
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
+            font-family: 'Montserrat', 'Segoe UI', system-ui, -apple-system, sans-serif;
             overflow: hidden;
         }
 
-        /* Logo container */
-        .logo-container {
-            position: relative;
-            width: 100%;
-            max-width: 500px;
-            padding: 20px;
-            box-sizing: border-box;
+        /* Interactive Logo Button Container */
+        .pk-logo-button {
+            background: none;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            outline: none;
             display: flex;
             justify-content: center;
             align-items: center;
-        }
-
-        /* Responsive logo image with subtle esports glowing effect */
-        .logo-img {
             width: 100%;
-            height: auto;
-            max-height: 85vh;
-            object-fit: contain;
+            max-width: 520px;
+            aspect-ratio: 1 / 1;
+            position: relative;
             user-select: none;
-            -webkit-user-drag: none;
-            filter: drop-shadow(0 0 25px rgba(255, 215, 0, 0.25)) 
-                    drop-shadow(0 0 50px rgba(230, 35, 41, 0.15));
-            transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), 
-                        filter 0.3s ease;
+            -webkit-tap-highlight-color: transparent;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
         }
 
-        /* Interactive hover effect */
-        .logo-container:hover .logo-img {
-            transform: scale(1.03);
-            filter: drop-shadow(0 0 35px rgba(255, 215, 0, 0.4)) 
-                    drop-shadow(0 0 60px rgba(230, 35, 41, 0.25));
+        /* Hover & Active States */
+        .pk-logo-button:hover {
+            transform: scale(1.05);
+        }
+
+        .pk-logo-button:active {
+            transform: scale(0.98);
+        }
+
+        /* SVG Element & Glowing Effects */
+        .pk-logo-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+            filter: drop-shadow(0 15px 35px rgba(0, 0, 0, 0.85))
+                    drop-shadow(0 0 25px rgba(255, 215, 0, 0.2))
+                    drop-shadow(0 0 50px rgba(230, 35, 41, 0.15));
+            transition: filter 0.3s ease;
+        }
+
+        .pk-logo-button:hover .pk-logo-svg {
+            filter: drop-shadow(0 20px 45px rgba(0, 0, 0, 0.95))
+                    drop-shadow(0 0 35px rgba(255, 215, 0, 0.45))
+                    drop-shadow(0 0 65px rgba(230, 35, 41, 0.3));
+        }
+
+        /* Pulsing Glow Animations */
+        @keyframes sun-pulse {
+            0% { transform: scale(1); opacity: 0.95; }
+            50% { transform: scale(1.02); opacity: 1; filter: drop-shadow(0 0 12px var(--kurd-gold-glow)); }
+            100% { transform: scale(1); opacity: 0.95; }
+        }
+
+        .sun-rays-group {
+            transform-origin: 400px 325px;
+            animation: sun-pulse 4s infinite ease-in-out;
+        }
+
+        /* Hover animation triggers */
+        .pk-text-path {
+            transition: fill 0.3s ease, filter 0.3s ease;
+        }
+
+        .pk-logo-button:hover .pk-text-path {
+            fill: #FFFFFF;
+            filter: drop-shadow(0 0 8px var(--kurd-gold-glow));
+        }
+
+        .pk-banner-text {
+            transition: fill 0.3s ease, filter 0.3s ease, letter-spacing 0.3s ease;
+        }
+
+        .pk-logo-button:hover .pk-banner-text {
+            fill: #FFF;
+            filter: drop-shadow(0 0 10px var(--kurd-gold-glow));
+        }
+
+        .wing-accent {
+            transition: transform 0.3s ease;
+            transform-origin: 400px 325px;
+        }
+
+        .pk-logo-button:hover .wing-left {
+            transform: translateX(-4px) rotate(-1deg);
+        }
+
+        .pk-logo-button:hover .wing-right {
+            transform: translateX(4px) rotate(1deg);
         }
     </style>
 </head>
 <body>
 
-    <div class="logo-container">
-        <img class="logo-img" src="3517dbca.png" alt="Pro-Kurdish Gaming Logo">
-    </div>
+    <!-- Pro-Kurdish GAMER Logo Button (Glowing Esports Edition) -->
+    <button class="pk-logo-button" aria-label="Pro-Kurdish Gamer Logo Button">
+        <svg class="pk-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+            <defs>
+                <!-- Color Gradients -->
+                <linearGradient id="kurdRed" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FF4047"/>
+                    <stop offset="50%" stop-color="#E62329"/>
+                    <stop offset="100%" stop-color="#910D12"/>
+                </linearGradient>
+
+                <linearGradient id="kurdGreen" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#28C762"/>
+                    <stop offset="50%" stop-color="#1B9146"/>
+                    <stop offset="100%" stop-color="#0C4E23"/>
+                </linearGradient>
+
+                <linearGradient id="kurdGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FFF375"/>
+                    <stop offset="40%" stop-color="#FFD700"/>
+                    <stop offset="85%" stop-color="#D49700"/>
+                    <stop offset="100%" stop-color="#8C6000"/>
+                </linearGradient>
+
+                <linearGradient id="cyberMetal" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#4F5E73"/>
+                    <stop offset="25%" stop-color="#262F3A"/>
+                    <stop offset="75%" stop-color="#141920"/>
+                    <stop offset="100%" stop-color="#0A0D12"/>
+                </linearGradient>
+
+                <linearGradient id="beveledGold" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFF8A6"/>
+                    <stop offset="50%" stop-color="#FFD700"/>
+                    <stop offset="100%" stop-color="#A67B00"/>
+                </linearGradient>
+
+                <linearGradient id="silverBevel" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="30%" stop-color="#CFDCEB"/>
+                    <stop offset="75%" stop-color="#4F5D70"/>
+                    <stop offset="100%" stop-color="#212933"/>
+                </linearGradient>
+
+                <linearGradient id="bannerBg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#1D2531"/>
+                    <stop offset="50%" stop-color="#0E1319"/>
+                    <stop offset="100%" stop-color="#05070A"/>
+                </linearGradient>
+
+                <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="6" result="blur"/>
+                    <feMerge>
+                        <feMergeNode in="blur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+                
+                <clipPath id="shieldClip">
+                    <path d="M 400 65 L 610 160 L 610 335 L 565 515 L 400 625 L 235 515 L 190 335 L 190 160 Z"/>
+                </clipPath>
+            </defs>
+
+            <!-- Back Shield Outer Frame & Shadow -->
+            <path d="M 400 42 L 628 152 Q 643 158 643 175 L 643 345 L 595 530 L 400 655 L 205 530 L 157 345 L 157 175 Q 157 158 172 152 Z" fill="#090C11" stroke="#12171F" stroke-width="6"/>
+            
+            <!-- Outer Gold Beveled Trim -->
+            <path d="M 400 52 L 620 156 Q 632 161 632 175 L 632 340 L 585 522 L 400 642 L 215 522 L 168 340 L 168 175 Q 168 161 180 156 Z" fill="none" stroke="url(#kurdGold)" stroke-width="5" filter="url(#goldGlow)"/>
+
+            <!-- Wing Armor Plates (Esports Flair) -->
+            <g class="wing-accent wing-left">
+                <path d="M 160 190 L 105 270 L 130 355 L 175 390 L 175 315 L 150 250 Z" fill="url(#silverBevel)" stroke="#11161D" stroke-width="3"/>
+                <path d="M 130 355 L 85 415 L 120 465 L 180 440 L 182 385 Z" fill="url(#silverBevel)" stroke="#11161D" stroke-width="3"/>
+            </g>
+            <g class="wing-accent wing-right">
+                <path d="M 640 190 L 695 270 L 670 355 L 625 390 L 625 315 L 650 250 Z" fill="url(#silverBevel)" stroke="#11161D" stroke-width="3"/>
+                <path d="M 670 355 L 715 415 L 680 465 L 620 440 L 618 385 Z" fill="url(#silverBevel)" stroke="#11161D" stroke-width="3"/>
+            </g>
+
+            <!-- Inner Armor Frame -->
+            <path d="M 400 65 L 610 160 L 610 335 L 565 515 L 400 625 L 235 515 L 190 335 L 190 160 Z" fill="#131821" stroke="url(#silverBevel)" stroke-width="4"/>
+
+            <!-- KURDISTAN FLAG (Red, White, Green) -->
+            <g clip-path="url(#shieldClip)">
+                <!-- Red Top Band -->
+                <rect x="150" y="50" width="500" height="195" fill="url(#kurdRed)"/>
+                <!-- White Middle Band -->
+                <rect x="150" y="245" width="500" height="150" fill="#FFFFFF"/>
+                <!-- Green Bottom Band -->
+                <rect x="150" y="395" width="500" height="250" fill="url(#kurdGreen)"/>
+                <!-- Inner flag divider shadows -->
+                <line x1="180" y1="245" x2="620" y2="245" stroke="#FFF" stroke-width="2" opacity="0.4"/>
+                <line x1="180" y1="395" x2="620" y2="395" stroke="#105628" stroke-width="2" opacity="0.5"/>
+            </g>
+
+            <!-- 21-RAY KURDISH SUNBURST -->
+            <g class="sun-rays-group" transform="translate(400, 325)">
+                <circle cx="0" cy="0" r="65" fill="url(#kurdGold)" stroke="#FFF" stroke-width="2" filter="url(#goldGlow)"/>
+                <circle cx="0" cy="0" r="74" fill="none" stroke="url(#beveledGold)" stroke-dasharray="6 4" stroke-width="2" opacity="0.7"/>
+                
+                <!-- 21 Rays of the Kurdistan Flag -->
+                <!-- R1 to R21 with 17.1428 degrees angular spacing -->
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(17.14)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(34.28)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(51.42)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(68.56)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(85.70)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(102.84)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(119.98)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(137.12)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(154.26)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(171.40)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(188.54)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(205.68)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(222.82)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(239.96)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(257.10)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(274.24)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(291.38)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(308.52)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(325.66)"/>
+                <polygon points="0,-152 -11,-62 11,-62" fill="url(#kurdGold)" transform="rotate(342.80)"/>
+            </g>
+
+            <!-- CENTRAL 'PK' GAMING GLYPH / MONOGRAM -->
+            <g id="pk-monogram-center">
+                <!-- Background Shadow Offset -->
+                <path d="M 305 285 L 340 285 L 362 305 C 375 305 385 315 385 330 C 385 342 372 355 350 355 L 325 355 L 325 390 L 305 390 Z 
+                         M 355 285 L 375 285 L 435 328 L 472 285 L 505 285 L 445 350 L 495 390 L 460 390 L 420 345 L 390 380 L 360 380 L 385 345 Z" 
+                      fill="#07090C" transform="scale(1.1) translate(-40, -32)"/>
+
+                <!-- Letter P (Beveled Silver & Steel) -->
+                <path class="pk-text-path" d="M 295 280 L 350 280 C 375 280 395 295 395 320 C 395 345 375 355 350 355 L 325 355 L 320 390 L 290 390 Z" fill="url(#silverBevel)" stroke="#11161D" stroke-width="3"/>
+                <path d="M 323 298 L 345 298 C 358 298 365 305 365 318 C 365 330 358 337 345 337 L 322 337 Z" fill="#131820"/>
+
+                <!-- Letter K (Beveled Gold & Amber) -->
+                <path class="pk-text-path" d="M 375 280 L 415 280 L 452 322 L 485 280 L 525 280 L 465 345 L 520 390 L 480 390 L 435 340 L 410 375 L 380 375 L 412 340 Z" fill="url(#beveledGold)" stroke="#11161D" stroke-width="3"/>
+            </g>
+
+            <!-- LOWER BANNER "PRO-KURDISH" -->
+            <!-- Dark Banner Ribbon Base -->
+            <path d="M 140 520 L 210 515 L 400 545 L 590 515 L 660 520 L 650 595 L 400 625 L 150 595 Z" fill="url(#bannerBg)" stroke="#121721" stroke-width="4"/>
+            <!-- Golden Banner Trim -->
+            <path d="M 145 525 L 210 520 L 400 550 L 590 520 L 655 525 L 645 588 L 400 618 L 155 588 Z" fill="none" stroke="url(#kurdGold)" stroke-width="3.5" filter="url(#goldGlow)"/>
+
+            <!-- Esports Text: PRO-KURDISH -->
+            <text class="pk-banner-text" x="400" y="578" text-anchor="middle" font-family="'Montserrat', 'Impact', 'Segoe UI', sans-serif" font-weight="900" font-size="44" fill="#FFFFFF" letter-spacing="3" stroke="#000000" stroke-width="2.5">
+                PRO-KURDISH
+            </text>
+        </svg>
+    </button>
 
 </body>
 </html>
