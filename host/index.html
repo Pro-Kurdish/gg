@@ -412,142 +412,22 @@ window.jailbreakSuccess = function () {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pro-Kurdish GAMER Logo Button</title>
-    <style>
-        :root {
-            --kurd-red: #FF2B32;
-            --kurd-gold: #FFD700;
-            --kurd-gold-glow: #FFE866;
-            --kurd-green: #1B9146;
-            --kurd-green-bright: #24C45E;
-            --metal-dark: #0D1117;
-            --metal-border: #2F3947;
-            --metal-light: #52637A;
-        }
-
-        body {
-            margin: 0;
-            padding: 0;
-            background-color: #06080C;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            font-family: 'Montserrat', 'Segoe UI', system-ui, -apple-system, sans-serif;
-            overflow: hidden;
-        }
-
-        /* Interactive Logo Button Container */
-        .pk-logo-button {
-            background: none;
-            border: none;
-            padding: 0;
-            cursor: pointer;
-            outline: none;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            width: 100%;
-            max-width: 520px;
-            aspect-ratio: 1 / 1;
-            position: relative;
-            user-select: none;
-            -webkit-tap-highlight-color: transparent;
-            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        }
-
-        /* Hover & Active States */
-        .pk-logo-button:hover {
-            transform: scale(1.05);
-        }
-
-        .pk-logo-button:active {
-            transform: scale(0.98);
-        }
-
-        /* SVG Element & Glowing Effects */
-        .pk-logo-svg {
-            width: 100%;
-            height: 100%;
-            display: block;
-            filter: drop-shadow(0 15px 35px rgba(0, 0, 0, 0.85))
-                    drop-shadow(0 0 25px rgba(255, 215, 0, 0.2))
-                    drop-shadow(0 0 50px rgba(230, 35, 41, 0.15));
-            transition: filter 0.3s ease;
-        }
-
-        .pk-logo-button:hover .pk-logo-svg {
-            filter: drop-shadow(0 20px 45px rgba(0, 0, 0, 0.95))
-                    drop-shadow(0 0 35px rgba(255, 215, 0, 0.45))
-                    drop-shadow(0 0 65px rgba(230, 35, 41, 0.3));
-        }
-
-        /* Pulsing Glow Animations */
-        @keyframes sun-pulse {
-            0% { transform: scale(1); opacity: 0.95; }
-            50% { transform: scale(1.02); opacity: 1; filter: drop-shadow(0 0 12px var(--kurd-gold-glow)); }
-            100% { transform: scale(1); opacity: 0.95; }
-        }
-
-        .sun-rays-group {
-            transform-origin: 400px 325px;
-            animation: sun-pulse 4s infinite ease-in-out;
-        }
-
-        /* Hover animation triggers */
-        .pk-text-path {
-            transition: fill 0.3s ease, filter 0.3s ease;
-        }
-
-        .pk-logo-button:hover .pk-text-path {
-            fill: #FFFFFF;
-            filter: drop-shadow(0 0 8px var(--kurd-gold-glow));
-        }
-
-        .pk-banner-text {
-            transition: fill 0.3s ease, filter 0.3s ease, letter-spacing 0.3s ease;
-        }
-
-        .pk-logo-button:hover .pk-banner-text {
-            fill: #FFF;
-            filter: drop-shadow(0 0 10px var(--kurd-gold-glow));
-        }
-
-        .wing-accent {
-            transition: transform 0.3s ease;
-            transform-origin: 400px 325px;
-        }
-
-        .pk-logo-button:hover .wing-left {
-            transform: translateX(-4px) rotate(-1deg);
-        }
-
-        .pk-logo-button:hover .wing-right {
-            transform: translateX(4px) rotate(1deg);
-        }
-    </style>
-</head>
-<body>
-
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PRO-KURDISH Modern Gaming Logo</title>
+    <title>PRO-KURDISH Esports Gaming Logo</title>
     <style>
         :root {
-            --red: #FF2430;
+            --red: #FF2432;
             --white: #FFFFFF;
-            --green: #10B948;
+            --green: #14A842;
             --gold: #FFD700;
-            --gold-bright: #FFE853;
-            --bg-dark: #07090D;
-            --cyber-gray: #161D26;
-            --metallic: #D4E1EE;
-            --glow-red: 0 0 25px rgba(255, 36, 48, 0.6);
-            --glow-gold: 0 0 25px rgba(255, 215, 0, 0.6);
-            --glow-green: 0 0 25px rgba(16, 185, 72, 0.6);
+            --gold-glow: #FFF176;
+            --metal: #DCE5EE;
+            --dark-metal: #181F29;
+            --bg-dark: #07090C;
         }
 
         * {
@@ -564,7 +444,7 @@ window.jailbreakSuccess = function () {
             min-height: 100vh;
             overflow: hidden;
             font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
-            perspective: 1000px;
+            perspective: 1200px;
         }
 
         /* Modern Esports Logo Container */
@@ -575,48 +455,61 @@ window.jailbreakSuccess = function () {
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 24px;
+            padding: 20px;
             user-select: none;
             cursor: pointer;
             transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
         }
 
         .logo-container:hover {
-            transform: scale(1.04) rotateX(2deg) rotateY(1deg);
+            transform: scale(1.04) rotateX(3deg) rotateY(1deg);
         }
 
         svg {
             width: 100%;
             height: 100%;
             display: block;
-            filter: drop-shadow(0 20px 45px rgba(0, 0, 0, 0.85));
+            filter: drop-shadow(0 15px 35px rgba(0, 0, 0, 0.9));
         }
 
-        /* Cyber-geometric Animations */
-        .pulse-sun {
-            animation: sunGlow 3.5s infinite alternate ease-in-out;
-            transform-origin: 400px 320px;
+        /* High-energy Cyber & Glow Animations */
+        .sun-rays {
+            animation: sunPulse 3.5s infinite alternate ease-in-out;
+            transform-origin: 400px 330px;
         }
 
-        @keyframes sunGlow {
-            0% { filter: drop-shadow(0 0 8px var(--gold)); opacity: 0.92; }
-            100% { filter: drop-shadow(0 0 24px var(--gold-bright)); opacity: 1; }
+        @keyframes sunPulse {
+            0% { filter: drop-shadow(0 0 6px var(--gold)); opacity: 0.9; }
+            100% { filter: drop-shadow(0 0 20px var(--gold-glow)); opacity: 1; }
         }
 
-        .glow-red-wing {
-            animation: wingRedGlow 3s infinite alternate ease-in-out;
+        .glow-red {
+            animation: redPulse 3s infinite alternate ease-in-out;
         }
-        @keyframes wingRedGlow {
+        @keyframes redPulse {
             0% { filter: drop-shadow(0 0 4px var(--red)); }
-            100% { filter: drop-shadow(0 0 16px var(--red)); }
+            100% { filter: drop-shadow(0 0 14px var(--red)); }
         }
 
-        .glow-green-wing {
-            animation: wingGreenGlow 3s infinite alternate ease-in-out;
+        .glow-green {
+            animation: greenPulse 3s infinite alternate ease-in-out;
         }
-        @keyframes wingGreenGlow {
+        @keyframes greenPulse {
             0% { filter: drop-shadow(0 0 4px var(--green)); }
-            100% { filter: drop-shadow(0 0 16px var(--green)); }
+            100% { filter: drop-shadow(0 0 14px var(--green)); }
+        }
+
+        /* Interactive Hover Transitions */
+        .wing {
+            transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .logo-container:hover .wing-left {
+            transform: translate(-6px, -3px);
+        }
+
+        .logo-container:hover .wing-right {
+            transform: translate(6px, -3px);
         }
 
         .text-glow {
@@ -625,66 +518,59 @@ window.jailbreakSuccess = function () {
 
         .logo-container:hover .text-glow {
             fill: #FFFFFF;
-            filter: drop-shadow(0 0 12px var(--gold-bright));
+            filter: drop-shadow(0 0 10px var(--gold-glow));
         }
 
-        .chevron-glow {
+        .bracket-glow {
             transition: stroke 0.3s ease, filter 0.3s ease;
         }
 
-        .logo-container:hover .chevron-glow {
-            stroke: var(--gold);
+        .logo-container:hover .bracket-glow {
+            stroke: var(--gold-glow);
             filter: drop-shadow(0 0 8px var(--gold));
         }
     </style>
 </head>
 <body>
 
-    <div class="logo-container" aria-label="PRO-KURDISH Ultra-Modern Gaming Logo">
+    <div class="logo-container" aria-label="PRO-KURDISH Esports Gaming Logo">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
             <defs>
-                <!-- Modern Metallic & Cyber Gradients -->
-                <linearGradient id="neonRed" x1="0" y1="0" x2="1" y2="0.8">
-                    <stop offset="0%" stop-color="#FF525C"/>
-                    <stop offset="50%" stop-color="#FF1A26"/>
-                    <stop offset="100%" stop-color="#B3050F"/>
+                <!-- Cyber Gradations & Lighting -->
+                <linearGradient id="flagRed" x1="0%" y1="0%" x2="100%" y2="80%">
+                    <stop offset="0%" stop-color="#FF404C"/>
+                    <stop offset="50%" stop-color="#E62329"/>
+                    <stop offset="100%" stop-color="#9E0E14"/>
                 </linearGradient>
 
-                <linearGradient id="neonGreen" x1="0" y1="0" x2="1" y2="0.8">
-                    <stop offset="0%" stop-color="#24E564"/>
-                    <stop offset="50%" stop-color="#10B948"/>
-                    <stop offset="100%" stop-color="#086624"/>
+                <linearGradient id="flagGreen" x1="0%" y1="0%" x2="100%" y2="80%">
+                    <stop offset="0%" stop-color="#22D35A"/>
+                    <stop offset="50%" stop-color="#14A842"/>
+                    <stop offset="100%" stop-color="#095C21"/>
                 </linearGradient>
 
-                <linearGradient id="cyberGold" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#FFF580"/>
-                    <stop offset="45%" stop-color="#FFD700"/>
-                    <stop offset="80%" stop-color="#E09C00"/>
+                <linearGradient id="sunGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFF680"/>
+                    <stop offset="40%" stop-color="#FFD700"/>
+                    <stop offset="75%" stop-color="#DE9700"/>
                     <stop offset="100%" stop-color="#946300"/>
                 </linearGradient>
 
-                <linearGradient id="techMetal" x1="0" y1="0" x2="1" y2="1">
+                <linearGradient id="metalTech" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#FFFFFF"/>
-                    <stop offset="40%" stop-color="#D9E3EF"/>
-                    <stop offset="70%" stop-color="#566679"/>
-                    <stop offset="100%" stop-color="#1D242E"/>
+                    <stop offset="35%" stop-color="#DCE5EE"/>
+                    <stop offset="70%" stop-color="#5B6A7D"/>
+                    <stop offset="100%" stop-color="#1F2631"/>
                 </linearGradient>
 
-                <linearGradient id="darkArmor" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#222A36"/>
-                    <stop offset="60%" stop-color="#11161E"/>
-                    <stop offset="100%" stop-color="#070A0E"/>
-                </linearGradient>
-
-                <linearGradient id="textGrad" x1="0" y1="0" x2="0" y2="1">
+                <linearGradient id="textGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                     <stop offset="0%" stop-color="#FFFFFF"/>
-                    <stop offset="50%" stop-color="#E2EBF5"/>
-                    <stop offset="100%" stop-color="#A5B5C6"/>
+                    <stop offset="45%" stop-color="#EBF1F7"/>
+                    <stop offset="100%" stop-color="#A8B7C9"/>
                 </linearGradient>
 
-                <!-- Filters -->
-                <filter id="sunBlur" x="-30%" y="-30%" width="160%" height="160%">
-                    <feGaussianBlur stdDeviation="8" result="blur"/>
+                <filter id="goldBloom" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="7" result="blur"/>
                     <feMerge>
                         <feMergeNode in="blur"/>
                         <feMergeNode in="SourceGraphic"/>
@@ -692,103 +578,98 @@ window.jailbreakSuccess = function () {
                 </filter>
             </defs>
 
-            <!-- Ambient Background Glows -->
-            <circle cx="400" cy="320" r="240" fill="rgba(255, 215, 0, 0.05)" filter="blur(40px)"/>
-            <circle cx="260" cy="220" r="140" fill="rgba(255, 36, 48, 0.06)" filter="blur(35px)"/>
-            <circle cx="540" cy="220" r="140" fill="rgba(255, 36, 48, 0.06)" filter="blur(35px)"/>
-            <circle cx="400" cy="460" r="160" fill="rgba(16, 185, 72, 0.05)" filter="blur(35px)"/>
+            <!-- Atmospheric Backlight -->
+            <circle cx="400" cy="330" r="220" fill="rgba(255, 215, 0, 0.05)" filter="blur(35px)"/>
+            <circle cx="230" cy="240" r="130" fill="rgba(255, 36, 48, 0.05)" filter="blur(35px)"/>
+            <circle cx="570" cy="240" r="130" fill="rgba(255, 36, 48, 0.05)" filter="blur(35px)"/>
+            <circle cx="400" cy="450" r="140" fill="rgba(20, 168, 66, 0.05)" filter="blur(35px)"/>
 
-            <!-- OUTER CYBERNETIC FRAME & BRACKETS -->
-            <!-- Dark Base Geometric Chassis -->
-            <path d="M 400 135 L 590 235 L 675 220 L 595 440 L 400 645 L 205 440 L 125 220 L 210 235 Z" fill="url(#darkArmor)" stroke="#0E1218" stroke-width="6"/>
+            <!-- THE 21-RAY KURDISH SUNBURST (Geometric Gaming Edition) -->
+            <g class="sun-rays" filter="url(#goldBloom)">
+                <circle cx="400" cy="330" r="65" fill="url(#sunGold)"/>
+                <circle cx="400" cy="330" r="72" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.5"/>
 
-            <!-- Angular Cyber Wings (Red, White, Green Flag Sequence) -->
-            <!-- Top Red Angular Blades -->
-            <g class="glow-red-wing">
-                <polygon points="400,140 460,115 580,240 540,255 400,165" fill="url(#neonRed)"/>
-                <polygon points="400,140 340,115 220,240 260,255 400,165" fill="url(#neonRed)"/>
-                <polygon points="455,110 585,190 670,225 585,245 465,130" fill="url(#neonRed)"/>
-                <polygon points="345,110 215,190 130,225 215,245 335,130" fill="url(#neonRed)"/>
+                <!-- 21 Razor-Sharp Rays radiating from center (400, 330) -->
+                <!-- Spaced at exactly 360 / 21 ≈ 17.1428 degrees -->
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(17.14, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(34.28, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(51.42, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(68.56, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(85.70, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(102.84, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(119.98, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(137.12, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(154.26, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(171.40, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(188.54, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(205.68, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(222.82, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(239.96, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(257.10, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(274.24, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(291.38, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(308.52, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(325.66, 400, 330)"/>
+                <polygon points="400,165 388,255 412,255" fill="url(#sunGold)" transform="rotate(342.80, 400, 330)"/>
             </g>
 
-            <!-- Middle White & Silver Cyber Blades -->
-            <g>
-                <polygon points="135,230 230,265 245,340 185,385 160,320" fill="url(#techMetal)" stroke="#11161E" stroke-width="2"/>
-                <polygon points="665,230 570,265 555,340 615,385 640,320" fill="url(#techMetal)" stroke="#11161E" stroke-width="2"/>
-                <polygon points="190,380 250,335 270,390 215,440" fill="#FFFFFF" stroke="#0D1117" stroke-width="2"/>
-                <polygon points="610,380 550,335 530,390 585,440" fill="#FFFFFF" stroke="#0D1117" stroke-width="2"/>
+            <!-- LEFT CYBER WING (Forward Swept) -->
+            <g class="wing wing-left">
+                <!-- Red Top Spikes -->
+                <polygon class="glow-red" points="110,205 180,240 250,335 210,345 130,280" fill="url(#flagRed)"/>
+                <polygon points="120,200 190,180 280,290 235,320 150,250" fill="url(#flagRed)" stroke="#0E1218" stroke-width="2"/>
+                <!-- White Middle Blades -->
+                <polygon points="135,285 220,335 255,415 220,425 155,360" fill="url(#metalTech)"/>
+                <polygon points="160,320 230,360 270,445 250,470 190,400" fill="#FFFFFF" stroke="#0E1218" stroke-width="2"/>
+                <!-- Green Bottom Claws -->
+                <polygon class="glow-green" points="175,410 240,435 295,505 250,535 180,470" fill="url(#flagGreen)"/>
+                <polygon points="205,465 260,485 305,535 275,565 210,515" fill="url(#flagGreen)" stroke="#0E1218" stroke-width="2"/>
             </g>
 
-            <!-- Bottom Green Cyber Blades -->
-            <g class="glow-green-wing">
-                <polygon points="215,440 340,545 365,595 270,515" fill="url(#neonGreen)"/>
-                <polygon points="585,440 460,545 435,595 530,515" fill="url(#neonGreen)"/>
-                <polygon points="360,590 400,640 440,590 400,565" fill="url(#neonGreen)"/>
+            <!-- RIGHT CYBER WING (Forward Swept) -->
+            <g class="wing wing-right">
+                <!-- Red Top Spikes -->
+                <polygon class="glow-red" points="690,205 620,240 550,335 590,345 670,280" fill="url(#flagRed)"/>
+                <polygon points="680,200 610,180 520,290 565,320 650,250" fill="url(#flagRed)" stroke="#0E1218" stroke-width="2"/>
+                <!-- White Middle Blades -->
+                <polygon points="665,285 580,335 545,415 580,425 645,360" fill="url(#metalTech)"/>
+                <polygon points="640,320 570,360 530,445 550,470 610,400" fill="#FFFFFF" stroke="#0E1218" stroke-width="2"/>
+                <!-- Green Bottom Claws -->
+                <polygon class="glow-green" points="625,410 560,435 505,505 550,535 620,470" fill="url(#flagGreen)"/>
+                <polygon points="595,465 540,485 495,535 525,565 590,515" fill="url(#flagGreen)" stroke="#0E1218" stroke-width="2"/>
             </g>
 
-            <!-- Inner Hexagonal Tech Frame -->
-            <polygon points="400,185 550,260 550,425 400,545 250,425 250,260" fill="#0C1016" stroke="url(#techMetal)" stroke-width="3"/>
-
-            <!-- 21-RAY KURDISH SUNBURST (Geometric Gaming Re-engineering) -->
-            <g class="pulse-sun" filter="url(#sunBlur)">
-                <!-- Golden core matrix -->
-                <circle cx="400" cy="320" r="70" fill="url(#cyberGold)"/>
-                <circle cx="400" cy="320" r="78" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
-
-                <!-- 21 Razor-Sharp Geometric Rays -->
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(17.14, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(34.28, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(51.42, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(68.56, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(85.70, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(102.84, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(119.98, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(137.12, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(154.26, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(171.40, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(188.54, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(205.68, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(222.82, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(239.96, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(257.10, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(274.24, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(291.38, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(308.52, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(325.66, 400, 320)"/>
-                <polygon points="400,148 389,245 411,245" fill="url(#cyberGold)" transform="rotate(342.80, 400, 320)"/>
-            </g>
-
-            <!-- FUTURISTIC 'PK' CENTERPIECE -->
+            <!-- CENTRAL 'PK' GAMING MONOGRAM -->
             <g id="pk-monogram">
-                <!-- Dark Background Shield / Cutout -->
-                <path d="M 290 280 L 375 280 L 390 300 L 410 300 L 425 280 L 510 280 L 450 345 L 515 415 L 470 415 L 420 355 L 400 375 L 400 415 L 365 415 L 365 375 L 325 375 L 325 415 L 290 415 Z" fill="#07090D" opacity="0.9"/>
+                <!-- Dark Background Shadow Mask -->
+                <path d="M 275 285 L 375 285 L 390 310 L 410 310 L 425 285 L 525 285 L 460 345 L 530 420 L 475 420 L 425 355 L 405 380 L 405 420 L 360 420 L 360 380 L 320 380 L 320 420 L 275 420 Z" fill="#06090D" filter="url(#goldBloom)" opacity="0.95"/>
 
-                <!-- 'P' Element: Cyber Geometric -->
-                <path d="M 295 285 L 375 285 L 395 305 L 395 335 L 375 355 L 325 355 L 325 410 L 295 410 Z" fill="url(#techMetal)" stroke="#0E1218" stroke-width="2.5"/>
-                <polygon points="325,305 365,305 375,315 375,330 365,335 325,335" fill="#090C11"/>
+                <!-- Letter P: Cyber Beveled Facets -->
+                <path d="M 285 290 L 375 290 L 395 310 L 395 345 L 370 365 L 320 365 L 315 415 L 285 415 Z" fill="url(#metalTech)" stroke="#06090D" stroke-width="3"/>
+                <polygon points="320,310 365,310 375,320 375,335 365,345 320,345" fill="#0A0E14"/>
 
-                <!-- 'K' Element: Cyber Interlock -->
-                <path d="M 395 285 L 425 285 L 455 330 L 485 285 L 515 285 L 465 345 L 515 410 L 480 410 L 435 352 L 425 365 L 425 410 L 395 410 Z" fill="url(#cyberGold)" stroke="#0E1218" stroke-width="2.5"/>
-                
-                <!-- Inner Neon Facet highlights -->
-                <polygon points="440,345 425,365 425,405 400,405 400,290 420,290" fill="url(#cyberGold)" opacity="0.3"/>
+                <!-- Letter K: Cyber Interlocking Angles -->
+                <path d="M 405 290 L 435 290 L 460 330 L 490 290 L 525 290 L 468 350 L 522 415 L 482 415 L 440 355 L 425 370 L 425 415 L 395 415 Z" fill="url(#sunGold)" stroke="#06090D" stroke-width="3"/>
+                <polygon points="425,290 445,290 475,330 440,330" fill="#FFE853" opacity="0.3"/>
             </g>
 
-            <!-- LOWER MODERN WORDMARK: PRO-KURDISH -->
-            <g id="wordmark">
-                <!-- Outer glow backer -->
-                <text x="400" y="652" text-anchor="middle" font-family="'Montserrat', 'Orbitron', 'Segoe UI', sans-serif" font-weight="900" font-size="44" letter-spacing="4" fill="#000" stroke="#000" stroke-width="8" opacity="0.8">
-                    PRO-KURDISH
-                </text>
+            <!-- LOWER ESPORTS WORDMARK: PRO-KURDISH -->
+            <g id="esports-wordmark">
+                <!-- Base Framing Ribbon Bracket -->
+                <path class="bracket-glow" d="M 170 550 L 220 550 L 235 570 L 565 570 L 580 550 L 630 550 L 610 615 L 400 645 L 190 615 Z" fill="#090C11" stroke="url(#sunGold)" stroke-width="3.5"/>
                 
-                <!-- Main Typography -->
-                <text class="text-glow" x="400" y="652" text-anchor="middle" font-family="'Montserrat', 'Orbitron', 'Segoe UI', sans-serif" font-weight="900" font-size="44" letter-spacing="4" fill="url(#textGrad)">
+                <!-- Inner Decorative Accents -->
+                <polygon points="190,560 215,560 225,575 195,575" fill="url(#flagRed)"/>
+                <polygon points="610,560 585,560 575,575 605,575" fill="url(#flagGreen)"/>
+
+                <!-- Text "PRO-KURDISH" -->
+                <text class="text-glow" x="400" y="605" text-anchor="middle" font-family="'Montserrat', 'Orbitron', 'Segoe UI', sans-serif" font-weight="900" font-size="43" letter-spacing="4" fill="url(#textGrad)" stroke="#000000" stroke-width="1.5">
                     PRO-KURDISH
                 </text>
 
-                <!-- Modern Lower Chevron Support Bar -->
-                <path class="chevron-glow" d="M 240 680 L 400 705 L 560 680 L 400 690 Z" fill="url(#cyberGold)" stroke="url(#techMetal)" stroke-width="2"/>
+                <!-- Lower Angular Chevron -->
+                <path d="M 320 625 L 400 640 L 480 625 L 400 632 Z" fill="url(#sunGold)"/>
             </g>
         </svg>
     </div>
