@@ -319,80 +319,8 @@ window.jailbreakSuccess = function () {
       0 0 8px rgba(34, 197, 94, 0.55),
       0 0 22px rgba(22, 163, 74, 0.35) !important;
   }
-<style>
-  .home-title-glow {
-    color: #ffffff !important;
-    text-shadow:
-      0 0 8px rgba(254, 189, 17, 0.85),
-      0 0 18px rgba(254, 189, 17, 0.55),
-      0 0 34px rgba(237, 32, 36, 0.35);
-  }
-<style>
-  @keyframes epicGlowShift {
-    0%, 100% {
-      background-position: 0% 50%;
-      text-shadow: 0 0 14px rgba(56, 189, 248, 0.55), 0 0 34px rgba(168, 85, 247, 0.35);
-    }
-    50% {
-      background-position: 100% 50%;
-      text-shadow: 0 0 16px rgba(244, 114, 182, 0.6), 0 0 38px rgba(56, 189, 248, 0.4);
-    }
-  }
-<style>
-  .epic-name-wrap {
-    position: relative;
-    display: inline-block;
-    padding: 0.08em 0.25em;
-    isolation: isolate;
-  }
-
-  .epic-name-text {
-    position: relative;
-    z-index: 2;
-    font-weight: 900;
-    background: linear-gradient(110deg, #ffffff 0%, #fff3b0 25%, #7dd3fc 52%, #f0abfc 78%, #ffffff 100%);
-    background-size: 220% 220%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    -webkit-text-fill-color: transparent;
-    animation: epicTextSweep 4.5s ease-in-out infinite alternate;
-  }
-
-  .epic-name-aura {
-    position: absolute;
-    inset: -14% -8%;
-    z-index: 1;
-    border-radius: 999px;
-    background: radial-gradient(
-      ellipse at center,
-      rgba(56, 189, 248, 0.72) 0%,
-      rgba(192, 132, 252, 0.58) 38%,
-      rgba(251, 191, 36, 0.36) 65%,
-      transparent 82%
-    );
-    filter: blur(26px) saturate(1.6);
-    pointer-events: none;
-    animation: epicAuraPulse 3.6s ease-in-out infinite alternate;
-  }
-
-  @keyframes epicTextSweep {
-    0% { background-position: 0% 50%; }
-    100% { background-position: 100% 50%; }
-  }
-
-  @keyframes epicAuraPulse {
-    0% {
-      opacity: 0.65;
-      transform: scale(0.96);
-    }
-    100% {
-      opacity: 1;
-      transform: scale(1.06);
-    }
-  }
 </style>
-<div class="home-title" style="font-size: 5rem !important;"><span class="wk"></span> <span class="epic-name-wrap"><span class="epic-name-aura" aria-hidden="true"></span><span class="epic-name-text">نڤیسینگه ها ابراهیم</span></span></div>
+<div class="home-title" style="font-size: 5rem !important;"><span class="wk"></span> نڤیسینگه ها ابراهیم</div>
           <div class="home-div">
             <i></i>
             <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
@@ -401,6 +329,7 @@ window.jailbreakSuccess = function () {
               <circle cx="12" cy="15.3" r="1.6" fill="#fff"/>
               <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#fff"/>
             </svg>
+            <i></i>
           </div>
         </div>
         <div class="startrow">
