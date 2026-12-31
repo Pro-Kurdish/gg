@@ -11,7 +11,7 @@ html,body{height:100%}
 body{
   font:16px/1.4 "Segoe UI","SF Pro Display","Helvetica Neue",system-ui,sans-serif;
   color:#ffe566;
-  background:#1848c8;
+  background:#030407;
   min-height:100%;
   overflow-x:hidden;
 }
@@ -35,13 +35,13 @@ body{
 }
 .ver-pill{
   position:fixed;top:1rem;right:24.2rem;z-index:30;
-  padding:.38rem 1.05rem;border-radius:999px;background:#1239a8;
+  padding:.38rem 1.05rem;border-radius:999px;background:rgba(5,10,24,.78);
   border:2px solid #ffe566;color:#ffe566;font-size:1rem;font-weight:800;
   letter-spacing:.02em;
 }
 #homeCard{
   width:min(860px,100%);margin:0 auto;padding:1.7rem 2.6rem 1.5rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:26px;
+  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:26px;
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-flex-direction:column;flex-direction:column;
 }
@@ -72,7 +72,7 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 #sub{margin:.75rem 0 0;color:#d7e2ff;font-size:1.15rem;font-weight:700}
 #homeInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:22px;
+  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:22px;
 }
 #homeInfo .label,#loaderInfo .label{
   margin:0 0 .55rem;font-size:1.02rem;font-weight:800;letter-spacing:.14em;
@@ -85,7 +85,7 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 }
 .hi-chip{
   margin:.35rem;padding:.5rem 1.15rem;border:1.5px solid #2a5fd4;border-radius:999px;
-  background:#1848c8;font-size:1.18rem;white-space:nowrap;
+  background:rgba(3,4,7,.65);font-size:1.18rem;white-space:nowrap;
 }
 .hi-chip .k{color:#ffe566;font-weight:800;margin-right:.45rem}
 .hi-chip b{color:#fff;font-weight:800}
@@ -106,7 +106,7 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 }
 #loader .postjb-card{
   width:min(860px,100%);margin:0 auto;padding:1.6rem 2.6rem 1.5rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:26px;
+  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:26px;
 }
 #status.pill-run,#statusMsg .pill-run{
   display:block;width:100%;max-width:36rem;margin:.2rem auto .8rem;
@@ -143,7 +143,7 @@ body.done #msg,body.done #successMsg{display:block}
 body.fail #msg,body.fail #failMsg{display:block}
 #loaderInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:22px;
+  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:22px;
 }
 #loaderInfo .label + .hi-row + .label{margin-top:.55rem}
 
@@ -151,7 +151,7 @@ body.fail #msg,body.fail #failMsg{display:block}
 .settings{
   position:fixed;top:0;right:0;bottom:0;width:23rem;z-index:40;
   overflow-y:auto;padding:1.35rem 1.25rem 1.8rem;text-align:left;
-  background:#1239a8;
+  background:rgba(5,10,24,.78);
   border-left:1px solid rgba(255,229,102,.28);
 }
 .settings .label{margin:0 0 .85rem;font-size:1.15rem;font-weight:800;color:#ffe566;letter-spacing:.01em}
@@ -168,7 +168,7 @@ body.fail #msg,body.fail #failMsg{display:block}
 .settings .chip-row{margin:.35rem 0 0}
 .settings .mini{
   display:inline-block;margin:.25rem .25rem 0 0;padding:.45rem .75rem;border-radius:999px;
-  background:#1848c8;border:1.5px solid #2a5fd4;color:#ffe566;font-weight:800;font-size:.95rem;
+  background:rgba(3,4,7,.65);border:1.5px solid #2a5fd4;color:#ffe566;font-weight:800;font-size:.95rem;
 }
 .settings .mini.on{background:#ffe566;color:#1239a8;border-color:#ffe566}
 
@@ -243,9 +243,39 @@ body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;dis
 #runSteps{display:none}
 body.running #runSteps,body.done #runSteps{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;-webkit-flex-wrap:wrap;flex-wrap:wrap;gap:.6rem;margin:.3rem 0 0}
 body.fail #runSteps{display:none!important}
-.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(255,255,255,.22);color:#c3d2f5;background:rgba(18,57,168,.35)}
-.rstep.active{border-color:#ffe566;color:#ffe566;background:#1239a8;font-weight:700}
+.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(255,255,255,.22);color:#c3d2f5;background:rgba(3,4,7,.65)}
+.rstep.active{border-color:#ffe566;color:#ffe566;background:rgba(5,10,24,.78);font-weight:700}
 .rstep.done{border-color:#5fe39a;color:#5fe39a;background:rgba(20,90,55,.45)}
+</style>
+<style id="pure-black-theme">
+  html,
+  body {
+    margin: 0 !important;
+    min-height: 100% !important;
+    background-color: #030407 !important;
+    background-image: radial-gradient(ellipse 80% 45% at 50% 0%, #0b2466 0%, #050a18 55%, #030407 100%) !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+  }
+
+  .mainContainer,
+  #initial-screen,
+  #exploit-main-screen,
+  .bg-gray-900,
+  .bg-gray-800,
+  .bg-gray-700\/60,
+  .bg-gray-700 {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  #choosejb-initial,
+  #exploit-status-panel,
+  #payloadsSection,
+  #DebugConsole,
+  .tabs {
+    border: 1px solid #222222 !important;
+  }
 </style>
 </head>
 <body>
