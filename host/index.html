@@ -11,7 +11,7 @@ html,body{height:100%}
 body{
   font:16px/1.4 "Segoe UI","SF Pro Display","Helvetica Neue",system-ui,sans-serif;
   color:#ffe566;
-  background:#030407;
+  background:#1848c8;
   min-height:100%;
   overflow-x:hidden;
 }
@@ -35,13 +35,13 @@ body{
 }
 .ver-pill{
   position:fixed;top:1rem;right:24.2rem;z-index:30;
-  padding:.38rem 1.05rem;border-radius:999px;background:rgba(5,10,24,.78);
+  padding:.38rem 1.05rem;border-radius:999px;background:#1239a8;
   border:2px solid #ffe566;color:#ffe566;font-size:1rem;font-weight:800;
   letter-spacing:.02em;
 }
 #homeCard{
   width:min(860px,100%);margin:0 auto;padding:1.7rem 2.6rem 1.5rem;text-align:center;
-  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:26px;
+  background:#1239a8;border:2px solid #2a5fd4;border-radius:26px;
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-flex-direction:column;flex-direction:column;
 }
@@ -72,7 +72,7 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 #sub{margin:.75rem 0 0;color:#d7e2ff;font-size:1.15rem;font-weight:700}
 #homeInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:22px;
+  background:#1239a8;border:2px solid #2a5fd4;border-radius:22px;
 }
 #homeInfo .label,#loaderInfo .label{
   margin:0 0 .55rem;font-size:1.02rem;font-weight:800;letter-spacing:.14em;
@@ -85,7 +85,7 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 }
 .hi-chip{
   margin:.35rem;padding:.5rem 1.15rem;border:1.5px solid #2a5fd4;border-radius:999px;
-  background:rgba(3,4,7,.65);font-size:1.18rem;white-space:nowrap;
+  background:#1848c8;font-size:1.18rem;white-space:nowrap;
 }
 .hi-chip .k{color:#ffe566;font-weight:800;margin-right:.45rem}
 .hi-chip b{color:#fff;font-weight:800}
@@ -106,7 +106,7 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 }
 #loader .postjb-card{
   width:min(860px,100%);margin:0 auto;padding:1.6rem 2.6rem 1.5rem;text-align:center;
-  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:26px;
+  background:#1239a8;border:2px solid #2a5fd4;border-radius:26px;
 }
 #status.pill-run,#statusMsg .pill-run{
   display:block;width:100%;max-width:36rem;margin:.2rem auto .8rem;
@@ -143,7 +143,7 @@ body.done #msg,body.done #successMsg{display:block}
 body.fail #msg,body.fail #failMsg{display:block}
 #loaderInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:rgba(5,10,24,.72);border:2px solid #2a5fd4;border-radius:22px;
+  background:#1239a8;border:2px solid #2a5fd4;border-radius:22px;
 }
 #loaderInfo .label + .hi-row + .label{margin-top:.55rem}
 
@@ -151,7 +151,7 @@ body.fail #msg,body.fail #failMsg{display:block}
 .settings{
   position:fixed;top:0;right:0;bottom:0;width:23rem;z-index:40;
   overflow-y:auto;padding:1.35rem 1.25rem 1.8rem;text-align:left;
-  background:rgba(5,10,24,.78);
+  background:#1239a8;
   border-left:1px solid rgba(255,229,102,.28);
 }
 .settings .label{margin:0 0 .85rem;font-size:1.15rem;font-weight:800;color:#ffe566;letter-spacing:.01em}
@@ -168,7 +168,7 @@ body.fail #msg,body.fail #failMsg{display:block}
 .settings .chip-row{margin:.35rem 0 0}
 .settings .mini{
   display:inline-block;margin:.25rem .25rem 0 0;padding:.45rem .75rem;border-radius:999px;
-  background:rgba(3,4,7,.65);border:1.5px solid #2a5fd4;color:#ffe566;font-weight:800;font-size:.95rem;
+  background:#1848c8;border:1.5px solid #2a5fd4;color:#ffe566;font-weight:800;font-size:.95rem;
 }
 .settings .mini.on{background:#ffe566;color:#1239a8;border-color:#ffe566}
 
@@ -243,39 +243,9 @@ body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;dis
 #runSteps{display:none}
 body.running #runSteps,body.done #runSteps{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;-webkit-flex-wrap:wrap;flex-wrap:wrap;gap:.6rem;margin:.3rem 0 0}
 body.fail #runSteps{display:none!important}
-.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(255,255,255,.22);color:#c3d2f5;background:rgba(3,4,7,.65)}
-.rstep.active{border-color:#ffe566;color:#ffe566;background:rgba(5,10,24,.78);font-weight:700}
+.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(255,255,255,.22);color:#c3d2f5;background:rgba(18,57,168,.35)}
+.rstep.active{border-color:#ffe566;color:#ffe566;background:#1239a8;font-weight:700}
 .rstep.done{border-color:#5fe39a;color:#5fe39a;background:rgba(20,90,55,.45)}
-</style>
-<style id="pure-black-theme">
-  html,
-  body {
-    margin: 0 !important;
-    min-height: 100% !important;
-    background-color: #030407 !important;
-    background-image: radial-gradient(ellipse 80% 45% at 50% 0%, #0b2466 0%, #050a18 55%, #030407 100%) !important;
-    background-repeat: no-repeat !important;
-    background-attachment: fixed !important;
-  }
-
-  .mainContainer,
-  #initial-screen,
-  #exploit-main-screen,
-  .bg-gray-900,
-  .bg-gray-800,
-  .bg-gray-700\/60,
-  .bg-gray-700 {
-    background-color: transparent !important;
-    background-image: none !important;
-  }
-
-  #choosejb-initial,
-  #exploit-status-panel,
-  #payloadsSection,
-  #DebugConsole,
-  .tabs {
-    border: 1px solid #222222 !important;
-  }
 </style>
 </head>
 <body>
@@ -307,20 +277,7 @@ window.jailbreakSuccess = function () {
     <main class="main">
       <section class="hero card home-panel" id="homeCard">
         <div class="home-deco" aria-hidden="true">
-<style>
-  .home-title {
-    color: #22c55e !important;
-    font-size: clamp(2.25rem, 4.5vw, 3.75rem) !important;
-    font-weight: 800 !important;
-    line-height: 1.2;
-    direction: rtl;
-    unicode-bidi: isolate;
-    text-shadow:
-      0 0 8px rgba(34, 197, 94, 0.55),
-      0 0 22px rgba(22, 163, 74, 0.35) !important;
-  }
-</style>
-<div class="home-title" style="font-size: 5rem !important;"><span class="wk"></span> نڤیسینگه ها ابراهیم</div>
+          <div class="home-title"><span class="wk">PS4</span> 9.00 - 14.05 Jailbreak</div>
           <div class="home-div">
             <i></i>
             <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
@@ -335,9 +292,7 @@ window.jailbreakSuccess = function () {
         <div class="startrow">
           <button id="run" type="button">Start</button>
         </div>
-<p id="sub" aria-live="polite" style="font-weight: 900; font-size: 2rem; color: #22C55E;">
-  Korek 0750 4058639<br>
-</p>
+        <p id="sub" aria-live="polite">Press Start when ready</p>
       </section>
 
       <section class="card home-info" id="homeInfo" aria-label="Console info">
@@ -354,7 +309,7 @@ window.jailbreakSuccess = function () {
   <main id="loader" hidden>
     <section class="hero card center postjb-card home-panel">
       <div class="home-deco" aria-hidden="true">
-        <div class="home-title" id="titleMsg"><span class="wk"></span> Please Wait</div>
+        <div class="home-title" id="titleMsg"><span class="wk">PS4</span> 9.00 - 14.05 Jailbreak</div>
         <div class="home-div">
           <i></i>
           <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
@@ -408,45 +363,8 @@ window.jailbreakSuccess = function () {
     <p class="hint" id="historyEmpty">No runs yet</p>
   </section>
 
-<!-- Footer Attribution -->
-<footer id="site-footer" class="py-4 bg-gray-900 font-bold text-center" style="font-size: 1.5rem !important;">
-  <div style="display: inline-flex; align-items: center; justify-content: center; gap: 0.65rem; flex-wrap: wrap;">
-    <svg viewBox="0 0 180 100" width="90" height="50" style="flex-shrink: 0; vertical-align: middle;" role="img" aria-label="Kurdistan Flag">
-      <defs>
-        <linearGradient id="krd-glow" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ED2024" />
-          <stop offset="50%" stop-color="#FEBD11" />
-          <stop offset="100%" stop-color="#278E43" />
-        </linearGradient>
-        <clipPath id="krd-badge">
-          <rect x="6" y="6" width="168" height="88" rx="14" />
-        </clipPath>
-      </defs>
-      <rect x="3" y="3" width="174" height="94" rx="16" fill="none" stroke="url(#krd-glow)" stroke-width="3" />
-      <g clip-path="url(#krd-badge)">
-        <rect x="6" y="6" width="168" height="29.3" fill="#ED2024" />
-        <rect x="6" y="35.3" width="168" height="29.4" fill="#FFFFFF" />
-        <rect x="6" y="64.7" width="168" height="29.3" fill="#278E43" />
-        <g transform="translate(90, 50)">
-          <polygon fill="#FEBD11"
-            points="0,-29 3.2,-15.5 10,-27.5 8.5,-13.5 19.5,-22 14,-9.5 27.5,-12.5 17.5,-3 31,0 17.5,3 27.5,12.5 14,9.5 19.5,22 8.5,13.5 10,27.5 3.2,15.5 0,29 -3.2,15.5 -10,27.5 -8.5,13.5 -19.5,22 -14,9.5 -27.5,12.5 -17.5,3 -31,0 -17.5,-3 -27.5,-12.5 -14,-9.5 -19.5,-22 -8.5,-13.5 -10,-27.5 -3.2,-15.5" />
-          <circle r="11" fill="#FEBD11" />
-        </g>
-      </g>
-    </svg>
-    <span class="font-bold" style="color: #ffffff !important; font-weight: 700 !important;">Created By</span>
-    <span class="font-bold" style="color: #ef4444 !important; font-weight: 700 !important;">IBRAHIM</span>
-    <span class="font-bold" style="color: #ef4444 !important; font-weight: 700 !important;">Pro-Kurdish</span>
-  </div>
-</footer>
-</main>
-  
-<!-- Footer Attribution -->
-<footer id="site-footer" class="text-center py-4 bg-gray-900 font-bold" style="font-size: 1.5rem !important;">
-   <span class="font-bold" style="color: #ffffff !important; font-weight: 700 !important;">Glory to Kurdistan a land of resilience, rich culture, and unbreakable spirit. May peace, unity, and prosperity always shine upon our mountains and people. Long live Kurdistan.
-</span>
-</footer>
-    </main>
+  <footer id="footer"><b>Developed by <a href="https://github.com/X-F1REBALL-X" target="_blank" rel="noopener">X-F1REBALL-X</a></b></footer>
+</div>
 
 <div id="wrap" style="display:none"><div id="state"></div><div id="out"></div></div>
 <div id="ramBox" style="display:none"></div>
